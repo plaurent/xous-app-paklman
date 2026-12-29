@@ -5,6 +5,8 @@ Paklman — a maze game — as a standalone Xous app repository.
 Consumed by [`xous-distro-pakl`](../xous-distro-pakl), which vendors it into a
 xous-core checkout as `apps/paklman/`.
 
+![Paklman running on a Precursor: a maze level with score and high score above, and level indicator at lower right](./assets/paklman.png)
+
 ## Building
 
 ```sh
