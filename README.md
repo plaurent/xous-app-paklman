@@ -26,4 +26,4 @@ That constraint is why vendoring is used.
 
 ## TLS / networking
 
-No networking. Uses `gam`, `modals` and `trng`.
+No networking. Uses `gam` and `trng`.
